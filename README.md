@@ -38,3 +38,11 @@ python3 -m unittest discover -s tests -v
 ```
 
 All three fixtures are synthetic and written for this project. Licensed under [MIT](LICENSE).
+
+## Related open-source tools
+
+- [Cerebro Video Preflight](https://github.com/danielconstante8-cyber/cerebro-video-preflight) — Check local media framing, codec, audio and optional full video decoding.
+- [Cerebro SEO Audit](https://github.com/danielconstante8-cyber/cerebro-seo-audit) — Review canonical, hreflang and metadata in a static directory or authorized sitemap.
+- [Cerebro PDF Check](https://github.com/danielconstante8-cyber/cerebro-pdf-check) — Inspect PDF extractability and possible scans locally; no OCR.
+
+More resources for creators: [Cerebro Híbrido](https://cerebrohibrido.com/recursos/creadores/).

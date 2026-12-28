@@ -46,3 +46,11 @@ python3 -m unittest discover -s tests -v
 Los tres fixtures son inventados para el proyecto: no contienen material de usuarios, películas, canales ajenos ni datos reales. No se utiliza ni requiere ninguna API.
 
 Licencia: [MIT](LICENSE).
+
+## Herramientas de código abierto relacionadas
+
+- [Cerebro Video Preflight](https://github.com/danielconstante8-cyber/cerebro-video-preflight) — Revisa encuadre, códec, audio y decodificación opcional de video local.
+- [Cerebro SEO Audit](https://github.com/danielconstante8-cyber/cerebro-seo-audit) — Revisa canonical, hreflang y metadatos de un directorio estático o sitemap autorizado.
+- [Cerebro PDF Check](https://github.com/danielconstante8-cyber/cerebro-pdf-check) — Revisa texto extraíble y posibles escaneos de PDF local; no realiza OCR.
+
+Más recursos para creadores: [Cerebro Híbrido](https://cerebrohibrido.com/recursos/creadores/).
