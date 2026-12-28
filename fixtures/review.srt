@@ -1,0 +1,21 @@
+1
+00:00:00,000 --> 00:00:01,000
+Revisa la señal.
+
+2
+00:00:00,800 --> 00:00:01,100
+Revisa la señal.
+
+3
+00:00:03,000 --> 00:00:12,000
+Primera línea de un ejemplo deliberadamente demasiado largo para leer con comodidad.
+Segunda línea.
+Tercera línea.
+
+4
+00:00:60,000 --> 00:00:02,000
+Marca inválida, creada para la prueba.
+
+5
+00:00:14,000 --> 00:00:13,000
+Fin antes de inicio.

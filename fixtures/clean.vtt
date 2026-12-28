@@ -1,0 +1,13 @@
+WEBVTT
+
+NOTE This synthetic file includes metadata and markup.
+
+STYLE
+::cue { color: white; }
+
+opening
+00:00.000 --> 00:02.000 align:start
+<v Mia>Welcome to a synthetic example.
+
+00:02.000 --> 00:04.000
+<b>Read</b> the caption &amp; check the timing.
